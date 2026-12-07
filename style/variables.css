@@ -1,0 +1,32 @@
+:root {
+    --color-blue: #0069BF;
+    --color-textBlue: #146DA7;
+    --color-black: #000;
+    --color-white: #FFF;
+    --color-text: #111111;
+
+    --padding: 2rem;
+
+    --size-medium: 1.5rem;
+
+    --header-height: 7.4rem;
+
+    --fz-s: 1rem;
+    --fz-xs: 1.2rem;
+    --fz-m: 1.4rem;
+    --fz-m-plus: 1.6rem;
+    --fz-xl: 4.2rem;
+}
+
+@media (max-width: 1199px) {
+    :root {
+        --padding: 1.5rem;
+    }
+}
+
+@media (max-width: 575px) {
+    :root {
+        --padding: 1rem;
+        --header-height: 6.4rem;
+    }
+}

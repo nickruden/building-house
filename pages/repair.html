@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Строительство домов</title>
+    <link rel="icon" href="../assets/images/logo.jpg" type="image/x-icon">
+
+
+    <!-- БИБИЛИОТЕКИ -->
+    <link rel="stylesheet" href="../assets/libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../assets/libs/imask/imask.js">
+    <link rel="stylesheet" href="../assets/libs/fancybox/fancybox.css">
+
+    <!-- ОБЩИЕ СТИЛИ -->
+    <link rel="stylesheet" href="../style/variables.css">
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/custom.css">
+
+    <link rel="stylesheet" href="../style/components/header.css">
+    <link rel="stylesheet" href="../style/components/footer.css">
+    <link rel="stylesheet" href="../style/components/breadcrumbs.css">
+    <link rel="stylesheet" href="../style/components/gray-banner.css">
+    <link rel="stylesheet" href="../style/components/my-accordion.css">
+    <link rel="stylesheet" href="../style/components/faq-section.css">
+    <link rel="stylesheet" href="../style/components/our-services.css">
+    <link rel="stylesheet" href="../style/components/cottage-card.css">
+
+    <link rel="stylesheet" href="../style/UI/button.css">
+
+
+    <!-- СТИЛИ ДЛЯ ГЛАВНОЙ СТРАНИЦЫ -->
+    <link rel="stylesheet" href="../style/pages/repair.css">
+</head>
+
+<body>
+    <header class="header" data-white>
+        <div class="my-container header__container">
+            <a href="../index.html" class="header__logo">
+                <img src="../assets/images/logo.png" alt="логотип">
+            </a>
+            <nav class="header__nav  d-none d-lg-flex">
+                <div class="header__dropdown-wrap">
+                    <button type="button" class="header__menu-btn" aria-haspopup="true" aria-expanded="false">
+                        <span>
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0.333313 0.552628L9.66665 0.552629" stroke-width="1.10526"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF" />
+                                <path d="M0.333313 4.63596L9.66665 4.63596" stroke-width="1.10526"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF" />
+                                <path d="M0.333313 8.71928L9.66665 8.71929" stroke-width="1.10526"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF" />
+                            </svg>
+                        </span>
+                        Меню
+                    </button>
+                    <div class="header__dropdown">
+                        <div class="header__dropdown-inner">
+                            <div class="header__dropdown-col">
+                                <p class="header__dropdown-title">Информация</p>
+                                <ul class="header__dropdown-list">
+                                    <li><a href="#">О компании</a></li>
+                                    <li><a href="./materialy-tehnologii.html">Материалы и технологии</a></li>
+                                    <li><a href="#">Производство</a></li>
+                                    <li><a href="#">Сроки строительства</a></li>
+                                    <li><a href="#">Построенные объекты</a></li>
+                                    <li><a href="#">Статьи</a></li>
+                                </ul>
+                            </div>
+                            <div class="header__dropdown-col">
+                                <p class="header__dropdown-title">Кредит и ипотека</p>
+                                <ul class="header__dropdown-list">
+                                    <li><a href="./pages/crediting.html">Кредитование</a></li>
+                                    <li><a href="./pages/ipoteka.html">Ипотека</a></li>
+                                </ul>
+                            </div>
+                            <div class="header__dropdown-col">
+                                <p class="header__dropdown-title">Новости</p>
+                                <ul class="header__dropdown-list">
+                                    <li><a href="./news.html">Новости</a></li>
+                                    <li><a href="./rewiews.html">Отзывы</a></li>
+                                    <li><a href="./great-offers.html">Выгодные предложения</a></li>
+                                    <li><a href="./cottages-page.html">Каталог коттеджей</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="./building-house.html">Строительство домов</a>
+                <a href="./repair.html">Ремонт и отделка</a>
+                <a href="#">Навесы</a>
+                <a href="#">Заборы</a>
+                <a href="#">Беседки</a>
+                <a href="#">Бани</a>
+            </nav>
+            <div class="header__contacts d-none d-md-flex">
+                <a href="tel:+79999999999" class="header__phone">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M6.56694 3.60466L6.86893 4.28414C7.08278 4.76529 7.1897 5.00586 7.21295 5.25033C7.2352 5.48427 7.20238 5.72017 7.11711 5.93916C7.028 6.16799 6.85946 6.37023 6.52238 6.77472C6.18685 7.17736 6.01908 7.37868 5.92922 7.62467C5.84955 7.84274 5.82005 8.13105 5.8539 8.36073C5.89208 8.61982 5.9981 8.81822 6.21014 9.215C6.86989 10.4496 7.55065 11.1303 8.78521 11.7901C9.182 12.0021 9.38039 12.1081 9.63948 12.1463C9.86916 12.1802 10.1575 12.1507 10.3755 12.071C10.6215 11.9811 10.8229 11.8134 11.2255 11.4778C11.63 11.1408 11.8322 10.9722 12.0611 10.8831C12.28 10.7978 12.5159 10.765 12.7499 10.7873C12.9944 10.8105 13.2349 10.9174 13.7161 11.1313L14.3956 11.4333C14.8398 11.6307 15.062 11.7295 15.232 11.8771C15.445 12.0622 15.6018 12.3034 15.6844 12.5732C15.7502 12.7885 15.7502 13.0316 15.7502 13.5178C15.7502 14.229 15.7502 14.5847 15.6135 14.8832C15.4525 15.2348 15.1028 15.5524 14.7373 15.6789C14.427 15.7863 14.1082 15.7556 13.4705 15.694C6.6826 15.039 2.96117 11.3176 2.30618 4.52974C2.24464 3.89204 2.21388 3.57319 2.32129 3.26292C2.44782 2.89743 2.76539 2.54774 3.11704 2.38669C3.41556 2.24997 3.77117 2.24997 4.4824 2.24997C4.96859 2.24997 5.21168 2.24997 5.427 2.31585C5.69685 2.39842 5.93805 2.55518 6.1231 2.76823C6.27075 2.93823 6.36948 3.16038 6.56694 3.60466Z"
+                            stroke-width="1.12512" stroke-linecap="round" stroke="white" />
+                    </svg>+ 7 999 999 99 99</a>
+                <div class="header__socials">
+                    <a href="#" class="header__social" aria-label="Telegram"><img
+                            src="../assets/images/components/header/telegram.svg" alt=""></a>
+                    <a href="#" class="header__social" aria-label="WhatsApp"><img
+                            src="../assets/images/components/header/whatsapp.svg" alt=""></a>
+                    <a href="#" class="header__social" aria-label="Max"><img
+                            src="../assets/images/components/header/max.svg" alt=""></a>
+                </div>
+            </div>
+
+            <button type="button" class="burger-button d-lg-none" aria-expanded="false" aria-label="Открыть меню">
+                <span>
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.333313 0.552628L9.66665 0.552629" stroke-width="1.10526" stroke-linecap="round"
+                            stroke-linejoin="round" stroke="#FFFFFF" />
+                        <path d="M0.333313 4.63596L9.66665 4.63596" stroke-width="1.10526" stroke-linecap="round"
+                            stroke-linejoin="round" stroke="#FFFFFF" />
+                        <path d="M0.333313 8.71928L9.66665 8.71929" stroke-width="1.10526" stroke-linecap="round"
+                            stroke-linejoin="round" stroke="#FFFFFF" />
+                    </svg>
+                </span>
+                Меню
+            </button>
+
+            <div class="mobile-menu" aria-hidden="true">
+                <div class="mobile-menu__top">
+                    <a href="../index.html" class="header__logo" aria-label="На главную">
+                        <img src="../assets/images/logo.png" alt="Доможители">
+                    </a>
+                    <button type="button" class="mobile-menu__close" aria-label="Закрыть меню"><svg viewBox="0 0 17 17"
+                            fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M1 1l15 15M16 1 1 16" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" />
+                        </svg></button>
+                </div>
+                <div class="mobile-menu__body">
+                    <ul class="mobile-menu__list">
+                        <li><a href="./building-house.html">Строительство домов</a></li>
+                        <li><a href="./repair.html">Ремонт и отделка</a></li>
+                        <li><a href="#">Навесы</a></li>
+                        <li><a href="#">Заборы</a></li>
+                        <li><a href="#">Беседки</a></li>
+                        <li><a href="#">Бани</a></li>
+                    </ul>
+                    <div class="mobile-menu__info">
+                        <p class="mobile-menu__info-title">Информация</p>
+                        <ul class="mobile-menu__info-list">
+                            <li><a href="#">О компании</a></li>
+                            <li><a href="#">Производство</a></li>
+                            <li><a href="#">Сроки строительства</a></li>
+                            <li><a href="#">Построенные объекты</a></li>
+                            <li><a href="#">Статьи</a></li>
+                        </ul>
+                    </div>
+                    <div class="mobile-menu__bottom">
+                        <a href="tel:+79999999999" class="mobile-menu__phone"><svg viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M7.3 4.2 6.4 2.4C6.2 2 5.7 1.8 5.3 2 3.800 2.600 2.800 4.200 3.200 5.800c.8 3.500 3.500 6.500 7 8 1.600.7 3.300-.2 4-1.700.2-.4 0-.9-.4-1.100l-1.800-.9c-.4-.2-.8-.1-1.100.2l-.7.800C9.600 10.800 7.300 8.500 6.700 6.400l.8-.7c.3-.3.4-.7.2-1.100z"
+                                    stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" />
+                            </svg>+ 7 999 999 99 99</a>
+                        <div class="mobile-menu__socials">
+                            <a href="#" class="header__social" aria-label="Telegram"><img
+                                    src="../assets/images/components/header/telegram.svg" alt=""></a>
+                            <a href="#" class="header__social" aria-label="WhatsApp"><img
+                                    src="../assets/images/components/header/whatsapp.svg" alt=""></a>
+                            <a href="#" class="header__social" aria-label="Max"><img
+                                    src="../assets/images/components/header/max.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="breadcrumbs-wrap">
+            <div class="my-container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <ul class="breadcrumbs__path">
+                        <li class="breadcrumbs__path-item"><a href="../index.html">Главная</a></li>
+                        <li class="breadcrumbs__path-item" aria-current="page">Материалы и технологии</li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <section class="repair">
+            <div class="my-container" data-tabs>
+                <div class="repair__header">
+                    <div class="repair__header-texts">
+                        <h1 class="h1 repair__title">Ремонт и отделка</h1>
+                        <p class="repair__pre-title"> Вдохните в свой дом новую жизнь! Перепланировка, утепление,
+                            внешняя и внутренняя отделка, пристройка любой сложности, замена кровельного покрытия и
+                            многое другое</p>
+                    </div>
+                    <button class="my-btn medium color-blue repair__button">Получить консультацию</button>
+                </div>
+                <div class="repair__tabs" aria-label="Услуги ремонта">
+                    <button class="repair__tab is-active" id="repair-tab-01" aria-controls="repair-panel-01"
+                        data-tab="repair-01">
+                        <span class="repair__tab-number">01</span>
+                        <span class="repair__tab-name">Внешняя отделка</span>
+                        <span class="repair__tab-arrow"></span>
+                    </button>
+                    <button class="repair__tab" id="repair-tab-02" aria-controls="repair-panel-02" data-tab="repair-02">
+                        <span class="repair__tab-number">02</span>
+                        <span class="repair__tab-name">Внутренняя отделка</span>
+                        <span class="repair__tab-arrow"></span>
+                    </button>
+                    <button class="repair__tab" id="repair-tab-03" aria-controls="repair-panel-03" data-tab="repair-03">
+                        <span class="repair__tab-number">03</span>
+                        <span class="repair__tab-name">Перепланировка дома</span>
+                        <span class="repair__tab-arrow"></span>
+                    </button>
+                    <button class="repair__tab" id="repair-tab-04" aria-controls="repair-panel-04" data-tab="repair-04">
+                        <span class="repair__tab-number">04</span>
+                        <span class="repair__tab-name">Утепление</span>
+                        <span class="repair__tab-arrow"></span>
+                    </button>
+                </div>
+                <div class="repair__content">
+                    <h2 class="repair__subtitle">Примеры работ</h2>
+                    <div class="repair__panel is-active" id="repair-panel-01" aria-labelledby="repair-tab-01"
+                        data-tab-panel="repair-01">
+                        <div class="repair__gallery">
+                            <a href="../assets/images/repair/exterior-1.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-1.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/exterior-2.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-2.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/exterior-3.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-3.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/exterior-4.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-4.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/exterior-5.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-5.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/exterior-6.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-01">
+                                <img src="../assets/images/repair/exterior-6.jpg" alt="Пример внешней отделки"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="repair__panel" id="repair-panel-02" aria-labelledby="repair-tab-02"
+                        data-tab-panel="repair-02" hidden>
+                        <div class="repair__gallery">
+                            <a href="../assets/images/repair/interior-1.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-02">
+                                <img src="../assets/images/repair/interior-1.jpg" alt="Пример внутренней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/interior-2.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-02">
+                                <img src="../assets/images/repair/interior-2.jpg" alt="Пример внутренней отделки"
+                                    loading="lazy">
+                            </a>
+
+                            <a href="../assets/images/repair/interior-3.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-02">
+                                <img src="../assets/images/repair/interior-3.jpg" alt="Пример внутренней отделки"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="repair__panel" id="repair-panel-03" aria-labelledby="repair-tab-03"
+                        data-tab-panel="repair-03" hidden>
+                        <div class="repair__gallery">
+                            <a href="../assets/images/repair/planning-1.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-03">
+                                <img src="../assets/images/repair/planning-1.jpg" alt="Пример перепланировки"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="repair__panel" id="repair-panel-04" aria-labelledby="repair-tab-04"
+                        data-tab-panel="repair-04" hidden>
+                        <div class="repair__gallery">
+                            <a href="../assets/images/repair/insulation-1.jpg" class="repair__gallery-item"
+                                data-fancybox="repair-04">
+                                <img src="../assets/images/repair/insulation-1.jpg" alt="Пример утепления"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-standart my-faq">
+            <div class="my-container">
+                <h2 class="big-h2 my-faq__title">Ответы на частые <br> вопросы клиентов</h2>
+                <div class="my-faq__accordion my-accordion" data-accordion>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько стоит строительство под под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="my-container footer__container flex flex-column">
+            <div class="footer__top">
+                <nav class="footer__menu flex">
+                    <div class="footer__menu-container">
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Услуги</span>
+                            <ul class="footer__menu-list flex flex-column">
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Строительство
+                                        домов</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Ремонт и отделка</a>
+                                </li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Навесы</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Заборы</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Беседки</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Бани</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer__menu-container">
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Кредит и ипотека</span>
+                            <ul class="footer__menu-list flex flex-column">
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Кредитование</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Ипотека</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Информация</span>
+                            <ul class="footer__menu-list flex flex-column">
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">О компании</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Производство</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Сроки
+                                        строительства</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Построенные
+                                        объекты</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Статьи</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer__menu-container">
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Новости</span>
+                            <ul class="footer__menu-list flex flex-column">
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Отзывы</a></li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Фото и видео</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Контакты</span>
+                            <ul class="footer__menu-list flex flex-column">
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Связаться с нами</a>
+                                </li>
+                                <li class="footer__menu-item"><a href="" class="footer-menu-link">Выставочные
+                                        комплексы</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer__menu-container">
+                        <div class="footer__menu-block flex flex-column">
+                            <span class="footer__menu-title">Юридическая информация</span>
+                            <div class="footer__menu-list flex flex-column">
+                                <p class="footer__menu-item">ИНН 82750273529</p>
+                                <p class="footer__menu-item">ОГРН 827502735293463</p>
+                                <p class="footer__menu-item">Юридический адрес: г. Краснодар, <br> ул. Северная 100,
+                                    офис 123</p>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <a href="" class="footer__policy">Политика обработки персональных данных</a>
+                <a href="" class="footer__agree">Согласие на обработку персональных данных</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+    <script src="../assets/libs/fancybox/fancybox.umd.js"></script>
+    <script src="../assets/libs/imask/imask.js"></script>
+
+    <script src="../assets/script/my-accordion.js"></script>
+    <script src="../assets/script/header.js"></script>
+    <script src="../assets/script/modal.js"></script>
+    <script src="../assets/script/my-tabs.js"></script>
+
+    <script>Fancybox.bind("[data-fancybox]", {});</script>
+</body>
+
+</html>

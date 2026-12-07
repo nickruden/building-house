@@ -1,0 +1,290 @@
+.page-head {}
+
+.page-head__container {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+
+.page-head__body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.page-head__texts {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.page-head__title {}
+
+.page-head__pre-title {
+    font-size: var(--fz-m);
+    line-height: 1.5;
+    font-weight: 300;
+    max-width: 560px;
+}
+
+@media (max-width: 575px) {
+    .page-head__pre-title {
+        font-size: var(--fz-xs);
+    }
+}
+
+.page-head__credit-items {}
+
+.credit-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px 40px;
+}
+
+@media (max-width: 1199px) {
+    .credit-items {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .credit-items {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 769px) {
+    .credit-items {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .credit-items {
+        gap: 14px;
+    }
+}
+
+.credit-items__service {
+    padding: 20px;
+    padding-bottom: 38px;
+    background-color: #F6F6F6;
+    border-radius: 14px;
+}
+
+@media (max-width: 769px) {
+    .credit-items__service {
+        padding-bottom: 20px;
+    }
+}
+
+.credit-items__service-content {}
+
+
+
+/* СПЕЦИАЛЬНЫЕ ПРЕДЛОЖЕНИЯ */
+.special-offers {}
+
+.special-offers__title {
+    margin-bottom: 34px;
+}
+
+@media (max-width: 575px) {
+    .special-offers__title {
+        margin-bottom: 24px;
+    }
+}
+
+.special-offers__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: 1fr;
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .special-offers__cards {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .special-offers__cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 769px) {
+    .special-offers__cards {
+        grid-template-columns: 1fr;
+        grid-auto-flow: none;
+    }
+}
+
+.special-offers__card {
+    background-color: #F6F6F6;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.special-offers__card-img {
+    background-color: #EBEBEB;
+    height: 240px;
+    width: 100%;
+    overflow: hidden;
+}
+
+@media (max-width: 992px) {
+    .special-offers__card-img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 575px) {
+    .special-offers__card-img {
+        height: 200px;
+    }
+}
+
+.special-offers__card-img img {
+    height: 100%;
+    width: 100%;
+}
+
+.special-offers__card-body {
+    padding: 20px;
+    gap: 6px;
+}
+
+@media (max-width: 575px) {
+    .special-offers__card-body {
+        padding: 16px;
+    }
+}
+
+.special-offers__card-text {
+    gap: 6px;
+}
+
+.special-offers__card-text h3 {
+    font-size: var(--fz-m-plus);
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+.special-offers__card-text p {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+.special-offers__link {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+
+/* ПЕРСОНАЛЬНЫЙ МЕНЕДЖЕР */
+.credit-manager {
+    padding: 70px 0;
+}
+
+@media (max-width: 769px) {
+    .credit-manager {
+    padding: 70px 0px 100px;
+}
+}
+
+.credit-manager__container {
+    gap: 34px;
+}
+
+.credit-manager__head {
+    gap: 14px;
+}
+
+.credit-manager__title {
+}
+
+.credit-manager__accent {
+    color: var(--color-blue);
+}
+
+.credit-manager__text {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 300;
+    max-width: 900px;
+}
+
+.credit-manager__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .credit-manager__cards {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .credit-manager__cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 769px) {
+    .credit-manager__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .credit-manager__cards {
+        gap: 16px;
+    }
+}
+
+.credit-manager-card {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 16px;
+    padding-right: 24px;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.credit-manager-card__icon {
+    flex: none;
+    width: 40px;
+    height: 40px;
+}
+
+.credit-manager-card__icon svg {
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.credit-manager-card__text {
+    font-size: var(--fz-m);
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-text);
+}
+
+@media (max-width: 575px) {
+    .credit-manager-card__text {
+    font-size: var(--fz-xs);
+}
+}

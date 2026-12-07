@@ -1,0 +1,12 @@
+.my-faq {
+}
+.my-faq__title {
+    margin-bottom: 33px;
+}
+@media (max-width: 575px) {
+   .my-faq__title {
+    margin-bottom: 24px;
+}
+}
+.my-faq__accordion {
+}

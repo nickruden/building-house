@@ -1,0 +1,148 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 10px;
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s, visibility .3s;
+}
+
+.modal.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal__overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(17, 17, 17, 0.6);
+}
+
+.modal__dialog {
+    position: relative;
+    width: 360px;
+    max-width: 100%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 16px;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    transform: translateY(20px);
+    transition: transform .3s;
+}
+
+.modal.open .modal__dialog {
+    transform: translateY(0);
+}
+
+.modal__close {
+    position: fixed;
+    top: 22px;
+    right: 26px;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+.modal__close::before,
+.modal__close::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background-color: var(--color-white);
+}
+
+.modal__close::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.modal__close::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.modal__close:hover {
+    transform: rotate(90deg);
+}
+
+@media (max-width: 992px) {
+    .modal__close {
+        top: 85px;
+        right: 10px;
+    }
+}
+
+.modal__title {
+    margin-bottom: 12px;
+    font-size: 2.2rem;
+    line-height: 1.3;
+    font-weight: 600;
+    text-transform: none;
+}
+
+.modal__text {
+    font-size: var(--fz-m);
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+@media (max-width: 769px) {
+    .modal__title {
+        font-size: 2rem;
+    }
+
+    .modal__text {
+        font-size: var(--fz-xs);
+    }
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.modal-form__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-form__submit {
+    width: 100%;
+    padding: 15px 30px;
+}
+
+.modal__success {
+    display: none;
+    padding: 30px 0 10px;
+    text-align: center;
+}
+
+.modal__success .modal__title {
+    margin-bottom: 10px;
+}
+
+.modal.sent .modal__content {
+    display: none;
+}
+
+.modal.sent .modal__success {
+    display: block;
+}
+
+body.modal-open {
+    overflow: hidden;
+}

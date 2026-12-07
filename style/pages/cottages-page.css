@@ -1,0 +1,38 @@
+.house-sizes {}
+
+.house-sizes__title {
+    margin-bottom: 24px;
+}
+
+.house-sizes__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .house-sizes__cards {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .house-sizes__cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .house-sizes__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .house-sizes__cards {
+        gap: 24px;
+    }
+}
+
+.house-sizes__card {}

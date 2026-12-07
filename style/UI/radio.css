@@ -1,0 +1,62 @@
+.my-radio-btn {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.my-radio-btn__input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.my-radio-btn__dot {
+    position: relative;
+    flex-shrink: 0;
+    width: var(--fz-m);
+    height: var(--fz-m);
+    border: 1px solid var(--color-blue);
+    border-radius: 50%;
+    transition: box-shadow .2s;
+}
+
+.my-radio-btn__dot::after {
+    content: "";
+    position: absolute;
+    inset: calc(var(--fz-m) * 0.15);
+    border-radius: 50%;
+    background-color: var(--color-blue);
+    transform: scale(0);
+    transition: transform .2s;
+}
+
+.my-radio-btn__input:checked + .my-radio-btn__dot::after {
+    transform: scale(1);
+}
+
+.my-radio-btn:hover .my-radio-btn__dot {
+    box-shadow: 0 0 0 3px rgba(0, 105, 191, 0.12);
+}
+
+.my-radio-btn__input:focus-visible + .my-radio-btn__dot {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+}
+
+.my-radio-btn__input:disabled + .my-radio-btn__dot {
+    opacity: .4;
+}
+
+.my-radio-btn__text {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--fz-s);
+    line-height: 1.5;
+}
+
+.my-radio-btn__value {
+    font-size: var(--fz-xs);
+    font-weight: 500;
+}

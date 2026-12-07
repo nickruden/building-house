@@ -1,0 +1,63 @@
+.my-search {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 50px;
+    background: #F6F6F6;
+    transition: flex 0.3s ease, background 0.2s;
+    position: relative;
+}
+
+.my-search.is-expanded {
+    flex: 1 1 auto;
+    width: auto;
+}
+
+.my-search__field {
+    background: transparent;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    font-weight: 400;
+    color: var(--color-text);
+    max-width: 60px;
+    width: 100%;
+}
+
+.my-search.is-expanded .my-search__field {
+    max-width: 100%;
+}
+
+.my-search__button {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M8.49951 8.50002L10.4995 10.5' stroke='%23111111' stroke-width='.9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M9.5 5.5C9.5 3.29086 7.70914 1.5 5.5 1.5C3.29086 1.5 1.5 3.29086 1.5 5.5C1.5 7.70914 3.29086 9.5 5.5 9.5C7.70914 9.5 9.5 7.70914 9.5 5.5Z' stroke='%23111111' stroke-width='.9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 12px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Наведение */
+.my-search.is-expanded .my-search__button:hover {
+    background-color: #0280e7;
+}
+
+/* Активный поиск */
+.my-search.is-expanded .my-search__button {
+    background-color: var(--color-blue);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M8.49951 8.50002L10.4995 10.5' stroke='%23fff' stroke-width='.9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M9.5 5.5C9.5 3.29086 7.70914 1.5 5.5 1.5C3.29086 1.5 1.5 3.29086 1.5 5.5C1.5 7.70914 3.29086 9.5 5.5 9.5C7.70914 9.5 9.5 7.70914 9.5 5.5Z' stroke='%23fff' stroke-width='.9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+}

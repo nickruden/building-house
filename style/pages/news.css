@@ -1,0 +1,137 @@
+.news {}
+
+.news__title {
+    margin-bottom: 34px;
+}
+
+.news__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .news__cards {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .news__cards {
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 769px) {
+    .news__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .news__cards {
+        gap: 16px;
+    }
+}
+
+.news__card {}
+
+.news-card {
+    background-color: #F6F6F6;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: all .20s;
+}
+
+.news-card:hover {
+    text-decoration: none;
+}
+
+.news-card:hover * {
+    color: var(--color-blue) !important;
+    user-select: text;
+}
+
+.news-card:hover .news-card__image::after {
+    opacity: 1;
+}
+
+.news-card__image {
+    min-height: 240px;
+    border-radius: 14px 14px 0px 0px;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (max-width: 1199px) {
+    .news-card__image {
+        min-height: 230px;
+    }
+}
+
+@media (max-width: 769px) {
+    .news-card__image {
+        height: 220px;
+    }
+}
+
+.news-card__image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #0069bf31;
+    opacity: 0;
+    transition: opacity .2s ease;
+    pointer-events: none;
+}
+
+.news-card:hover .news-card__image::after {
+    opacity: 1;
+}
+
+.news-card__image img {
+    width: 100%;
+    height: 100%;
+}
+
+.news-card__body {
+    padding: 20px;
+    flex: 1;
+}
+
+@media (max-width: 769px) {
+    .news-card__body {
+        padding: 16px;
+    }
+}
+
+.news-card__content {
+    gap: 6px;
+    height: 100%;
+}
+
+.news-card__desc {
+    gap: 6px;
+    font-size: var(--fz-xs);
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--color-text);
+}
+
+.news-card__desc h3 {
+    font-size: var(--fz-m-plus);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.news-card__date {
+    font-size: var(--fz-xs);
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--color-text);
+    margin-top: auto;
+}

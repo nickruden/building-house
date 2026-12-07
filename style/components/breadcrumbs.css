@@ -1,0 +1,91 @@
+.breadcrumbs-wrap {
+    padding-top: 34px;
+    padding-bottom: 34px;
+}
+
+@media (max-width: 992px) {
+    .breadcrumbs-wrap {
+        padding-bottom: 28px;
+    }
+}
+
+@media (max-width: 769px) {
+    .breadcrumbs-wrap {
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 575px) {
+    .breadcrumbs-wrap {
+        padding-bottom: 14px;
+    }
+}
+
+.breadcrumbs {}
+
+.breadcrumbs__path {
+    display: flex;
+    gap: 12px;
+}
+
+.breadcrumbs__path-item {
+    color: rgba(17, 17, 17, 0.5);
+    font-size: var(--fz-s);
+    line-height: 1.2;
+    cursor: pointer;
+    position: relative;
+}
+
+.breadcrumbs__path-item {
+    color: rgba(17, 17, 17, 0.5);
+    font-size: var(--fz-s);
+    line-height: 1.2;
+    cursor: pointer;
+    position: relative;
+}
+
+.breadcrumbs__path-item a {
+    color: rgba(17, 17, 17, 0.5);
+    font-size: var(--fz-s);
+    line-height: 1.2;
+    cursor: pointer;
+    position: relative;
+}
+
+.breadcrumbs__path-item a:hover {
+    color: var(--color-blue);
+}
+
+.breadcrumbs__path-item::first-letter,
+.breadcrumbs__path-item a::first-letter {
+    text-transform: uppercase;
+}
+
+.breadcrumbs__path-item:not(:last-child) {
+    padding-right: 11px;
+}
+
+.breadcrumbs__path-item:last-child {
+    color: #BABABA;
+}
+
+.breadcrumbs__path-item:last-child a {
+    color: #BABABA;
+}
+
+.breadcrumbs__path-item:last-child a:hover {
+    text-decoration: none;
+    color: var(--color-blue);
+}
+
+.breadcrumbs__path-item:not(:last-child)::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 12px;
+    background-color: rgba(36, 36, 36, 0.5);
+    position: absolute;
+    right: 0px;
+    top: 0;
+    transform: rotate(14deg);
+}

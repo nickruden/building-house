@@ -1,0 +1,73 @@
+.rewiews {}
+
+.rewiews__title {
+    margin-bottom: 34px;
+}
+
+.rewiews__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 40px;
+}
+
+@media (max-width: 992px) {
+    .rewiews__cards {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 769px) {
+    .rewiews__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .rewiews__cards {
+        gap: 16px;
+    }
+}
+
+.rewiews-card {
+    padding: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 12px;
+    background-color: #F6F6F6;
+    min-height: 220px;
+}
+
+@media (max-width: 992px) {
+    .rewiews-card {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 575px) {
+    .rewiews-card {
+        padding: 16px;
+        min-height: 280px;
+    }
+}
+
+.rewiews-card__inner {
+    gap: 14px;
+}
+
+.rewiews-card__header {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+}
+
+.rewiews-card__author {
+    font-weight: 600;
+}
+
+.rewiews-card__location {
+    font-weight: 300;
+}
+
+.rewiews-card__text {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 300;
+}

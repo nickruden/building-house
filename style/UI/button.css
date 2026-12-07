@@ -1,0 +1,161 @@
+.my-btn {
+    padding: 19px 30px;
+    font-family: "Gilroy-Light";
+    font-size: var(--fz-m-plus);
+    line-height: 1.2;
+    font-weight: 500;
+    color: #242424;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-white);
+    border-radius: 100px;
+    transition: all .3s;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1199px) {
+    .my-btn {
+        padding: 17px 30px;
+        font-size: var(--fz-m-plus);
+    }
+}
+
+@media (max-width: 769px) {
+    .my-btn {
+        padding: 17px 30px;
+        font-size: var(--fz-m);
+    }
+}
+
+.my-btn:hover {
+    color: var(--color-white);
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
+}
+
+.my-btn.small {
+    padding: 9px 15px;
+    font-size: var(--fz-xs);
+    font-weight: 400;
+}
+
+.my-btn.medium {
+    padding: 15px 25px;
+    font-size: var(--fz-m);
+}
+
+.my-btn.no-bg {
+    background-color: transparent;
+    color: var(--color-white);
+}
+
+.my-btn.color-blue {
+    border-color: var(--color-blue);
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.my-btn.color-blue:hover {
+    border-color: #0062B2;
+    background-color: #0062B2;
+}
+
+.my-btn.no-bg:hover {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.my-btn.circle-btn {
+    border-radius: 100%;
+    max-width: 46px;
+    height: 46px;
+    width: 100%;
+    padding: 0;
+}
+
+.my-btn.circle-btn.big {
+    max-width: 60px;
+    height: 60px;
+}
+
+.my-btn.btn-outline {
+    border-color: rgba(17, 17, 17, 0.2);
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+@media (max-width: 992px) {
+    .my-btn.circle-btn.big {
+        max-width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 769px) {
+    .my-btn.circle-btn.big {
+        max-width: 46px;
+        height: 46px;
+    }
+}
+
+.my-btn.with-arrow {
+    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23242424'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20px 20px;
+}
+
+.my-btn.with-arrow.big {
+    background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23242424'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px 24px;
+}
+
+@media (max-width: 992px) {
+    .my-btn.with-arrow {
+        background-image: url("data:image/svg+xml,%3Csvg width='20px' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23242424'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 20px 20px;
+    }
+}
+
+@media (max-width: 769px) {
+    .my-btn.with-arrow {
+        background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23242424'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 16px 16px;
+    }
+}
+
+.my-btn:hover.with-arrow {
+    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23FFFFFF'/%3E%3C/svg%3E");
+}
+
+.my-btn.with-arrow.color-blue {
+    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6.52459 16.2879C6.89071 16.654 7.4843 16.654 7.85041 16.2879L13.4754 10.6629C13.8415 10.2968 13.8415 9.7032 13.4754 9.33709L7.85041 3.71209C7.4843 3.34597 6.8907 3.34597 6.52459 3.71209C6.15847 4.0782 6.15847 4.6718 6.52459 5.03791L11.4867 10L6.52459 14.9621C6.15847 15.3282 6.15847 15.9218 6.52459 16.2879Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23FFFFFF'/%3E%3C/svg%3E");
+}
+
+.my-btn.btn-tabs {
+    padding: 10px 15px;
+    border-radius: 100px;
+    background-color: #F6F6F6;
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    font-weight: 400;
+    color: var(--color-text);
+    border-color: #F6F6F6;
+}
+
+.my-btn.btn-tabs:hover {
+    background-color: #EBEBEB;
+}
+
+.my-btn.btn-tabs.is-active {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}

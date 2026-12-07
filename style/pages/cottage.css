@@ -1,0 +1,552 @@
+.cottage-tabs__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* ВЕРХНИЙ БЛОК */
+.cottage-hero {}
+
+.cottage-hero__inner {
+    display: grid;
+    grid-template-columns: 1fr 660px;
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .cottage-hero__inner {
+        grid-template-columns: 1fr 500px;
+    }
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__inner {
+        grid-template-columns: 1fr;
+        gap: 0px;
+    }
+}
+
+.cottage-hero__main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 460px;
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__main {
+        min-height: 0px;
+    }
+}
+
+.cottage-hero__title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 575px) {
+    .cottage-hero__title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+}
+
+.cottage-hero__badge {
+    display: none;
+    padding: 8px 10px;
+    border-radius: 100px;
+    background-color: var(--color-blue);
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--color-white);
+}
+
+.cottage-hero__badge.bage-on {
+    display: flex;
+}
+
+.cottage-hero__prices {
+    font-size: var(--fz-m);
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--color-black);
+    margin-bottom: 14px;
+}
+
+.cottage-hero__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 26px;
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__tags {
+        margin-bottom: 0;
+    }
+}
+
+.cottage-hero__tag {
+    padding: 10px 15px;
+    border-radius: 100px;
+    background-color: rgba(219, 219, 219, 0.3);
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.cottage-hero__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 90px;
+}
+
+@media (max-width: 1199px) {
+    .cottage-hero__buttons {
+        margin-bottom: 60px;
+    }
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__buttons {
+        margin-bottom: 0px;
+        order: 7;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .cottage-hero__buttons {
+        margin-top: 20px;
+    }
+
+    .cottage-hero__buttons .my-btn {
+        width: 100%;
+    }
+}
+
+.cottage-hero__params {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 60px;
+    margin-top: auto;
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__params {
+        order: 5;
+    }
+}
+
+@media (max-width: 575px) {
+    .cottage-hero__params {
+        gap: 16px 20px;
+    }
+}
+
+.cottage-hero__param {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--fz-m);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.cottage-hero__param img {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+}
+
+.cottage-hero__image {
+    position: relative;
+    height: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+@media (max-width: 992px) {
+    .cottage-hero__image {
+        height: 360px;
+        width: 100%;
+        order: 5;
+        margin-bottom: 30px;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 575px) {
+    .cottage-hero__image {
+        height: 238px;
+        margin-bottom: 24px;
+        margin-top: 24px;
+    }
+}
+
+.cottage-hero__image>img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cottage-hero__img-btn {
+    position: absolute;
+    left: 50%;
+    bottom: 14px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-radius: 100px;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(17px);
+    -webkit-backdrop-filter: blur(17px);
+    font-size: var(--fz-m);
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--color-white);
+    white-space: nowrap;
+    transition: background-color .2s;
+}
+
+@media (max-width: 575px) {
+    .cottage-hero__img-btn {
+        font-size: var(--fz-xs);
+        padding: 7px 12px;
+        width: 167px;
+    }
+}
+
+.cottage-hero__img-btn:hover {
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+.cottage-hero__img-btn img {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* ОПИСАНИЕ ПРОЕКТА */
+.cottage-about {}
+
+.cottage-about__title {
+    margin-bottom: 14px;
+}
+
+.cottage-about__text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 400;
+    color: var(--color-black);
+}
+
+
+/* ПЛАНИРОВКИ */
+.cottage-plans {}
+
+.cottage-plans__inner {
+    display: grid;
+    grid-template-columns: 360px minmax(0, 1fr);
+    gap: 40px;
+}
+
+@media (max-width: 992px) {
+    .cottage-plans__inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+.cottage-plans__info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.cottage-plans__head {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cottage-plans__note {
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.cottage-plans__images {
+    display: grid;
+    grid-template-columns: repeat(2, 360px);
+    gap: 40px;
+}
+
+@media (max-width: 1199px) {
+    .cottage-plans__images {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .cottage-plans__images {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cottage-plans__image {
+    display: block;
+    aspect-ratio: 360 / 359;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+@media (max-width: 575px) {
+    .cottage-plans__image {
+        max-height: 280px;
+        width: 100%;
+    }
+}
+
+.cottage-plans__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* КОМПЛЕКТАЦИИ И СТОИМОСТЬ */
+.cottage-kit {}
+
+.cottage-kit__head {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 34px;
+}
+
+@media (max-width: 575px) {
+    .cottage-kit__head {
+        margin-bottom: 24px;
+    }
+}
+
+.cottage-kit__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    align-items: stretch;
+}
+
+@media (max-width: 1199px) {
+    .cottage-kit__cards {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .cottage-kit__cards {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+.cottage-kit__card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px 10px 18px;
+    border-radius: 16px;
+    background-color: #F6F6F6;
+}
+
+.cottage-kit__card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cottage-kit__details.is-open {
+    height: 100%
+}
+
+.cottage-kit__box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background-color: var(--color-white);
+}
+
+.cottage-kit__name {
+    font-size: var(--fz-m-plus);
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.cottage-kit__price {
+    margin-top: -4px;
+    font-size: var(--fz-m);
+    line-height: 1.2;
+    font-weight: 500;
+    color: var(--color-blue);
+}
+
+.cottage-kit__lead,
+.cottage-kit__term {
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    color: var(--color-black);
+}
+
+.cottage-kit__divider {
+    height: 1px;
+    background-image: repeating-linear-gradient(to right,
+            rgba(17, 17, 17, 0.1) 0 6px,
+            transparent 6px 10px);
+}
+
+.cottage-kit__summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+}
+
+.cottage-kit__summary::-webkit-details-marker {
+    display: none;
+}
+
+.cottage-kit__summary {
+    position: relative;
+    padding-right: 20px;
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+}
+
+.cottage-kit__summary::-webkit-details-marker {
+    display: none;
+}
+
+/* две линии плюса */
+.cottage-kit__summary::before,
+.cottage-kit__summary::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 2px;
+    width: 10px;
+    height: 1px;
+    background-color: var(--color-text);
+    transition: transform .2s;
+}
+
+.cottage-kit__summary::before {
+    transform: translateY(-50%);
+}
+
+.cottage-kit__summary::after {
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.cottage-kit__details.is-open .cottage-kit__summary::before {
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.cottage-kit__details.is-open .cottage-kit__summary::after {
+    transform: translateY(-50%) rotate(135deg);
+}
+
+.cottage-kit__specs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cottage-kit__spec {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: var(--fz-s);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.cottage-kit__spec+.cottage-kit__spec {
+    padding-top: 11px;
+    background-image: repeating-linear-gradient(to right,
+            rgba(17, 17, 17, 0.1) 0 6px,
+            transparent 6px 10px);
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    background-position: top left;
+}
+
+.cottage-kit__spec b {
+    font-weight: 500;
+}
+
+.cottage-kit__buy-title {
+    font-size: var(--fz-xs);
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.cottage-kit__checkbox {
+    margin-top: auto;
+}
+
+.cottage-kit__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 2px 7px 0;
+}
+
+
+@media (max-width: 575px) {
+    .cottage-kit__footer {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+}
+
+.cottage-kit__total {
+    font-size: 2.4rem;
+    line-height: 1.5;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+    .cottage-kit__total {
+        font-size: 2rem;
+    }
+}

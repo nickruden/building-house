@@ -1,0 +1,94 @@
+.cottage-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.cottage-card:hover {
+    text-decoration: none;
+}
+
+.cottage-card__image {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+@media (max-width: 992px) {
+    .cottage-card__image {
+        height: 240px;
+    }
+}
+
+@media (max-width: 575px) {
+    .cottage-card__image {
+        height: 220px;
+    }
+}
+
+.cottage-card__image img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.cottage-card:hover .cottage-card__image img {
+    transform: scale(1.04);
+}
+
+.cottage-card__badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    border-radius: 100px;
+    background: var(--color-blue);
+    font-size: var(--fz-xs);
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--color-white);
+}
+
+@media (max-width: 767px) {
+    .cottage-card__badge {
+        top: 6px;
+        left: 6px;
+    }
+}
+
+.cottage-card__badge.badge-on {
+    display: inline-flex;
+}
+
+.cottage-card__body {
+    padding-top: 14px;
+    width: 100%;
+}
+
+.cottage-card__info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cottage-card__info-name {
+    font-size: var(--fz-m);
+    line-height: 1.3;
+    font-weight: 500;
+    max-width: 160px;
+}
+
+.cottage-card__info-prices {
+    font-size: var(--fz-m);
+    line-height: 1.3;
+    font-weight: 300;
+    color: rgba(17, 17, 17, 0.5);
+    text-align: right;
+    white-space: nowrap;
+}
