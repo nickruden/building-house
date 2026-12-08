@@ -170,6 +170,14 @@
     color: inherit;
 }
 
+.header__phone:hover {
+    color: var(--color-white);
+}
+
+.header.white .header__phone:hover {
+    color: var(--color-text);
+}
+
 .header__phone svg {
     width: 18px;
     height: 18px;
@@ -299,6 +307,7 @@
         flex-direction: column;
         gap: 15px;
         font-size: var(--fz-m-plus);
+        line-height: 1.3;
         font-weight: 500;
         list-style: none;
     }
@@ -307,7 +316,7 @@
         display: flex;
         flex-direction: column;
         gap: 10px;
-        margin-top: 80px;
+        margin-top: auto;
         width: 100%;
         max-width: 260px;
         line-height: 1.3;
@@ -315,6 +324,7 @@
 
     .mobile-menu__info-title {
         font-size: var(--fz-m-plus);
+        line-height: 1.3;
         font-weight: 500;
     }
 
@@ -332,8 +342,7 @@
         flex-direction: column;
         align-items: center;
         gap: 20px;
-        margin-top: auto;
-        padding-top: 50px;
+        padding-top: 40px;
     }
 
     .mobile-menu__phone {

@@ -490,6 +490,16 @@
     text-underline-position: from-font;
 }
 
+@media (max-width: 575px) {
+    .choose-house__card-title {
+        font-size: var(--fz-m);
+    }
+
+    .choose-house__card-link {
+        font-size: var(--fz-m);
+    }
+}
+
 .choose-house__card-link:hover {
     color: var(--color-blue);
     text-decoration: none;
@@ -1348,6 +1358,12 @@
 @media (max-width: 992px) {
     .callback-form__subtitle {
         font-size: 16px;
+    }
+}
+
+@media (max-width: 575px) {
+    .callback-form__subtitle {
+        font-size: 14px;
     }
 }
 
