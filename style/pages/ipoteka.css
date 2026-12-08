@@ -215,11 +215,6 @@
 
 .choose-house__swiper {
     overflow: visible;
-    cursor: grab;
-}
-
-.choose-house__swiper:active {
-    cursor: grabbing;
 }
 
 .choose-house__swiper-slide {

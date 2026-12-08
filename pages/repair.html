@@ -76,8 +76,8 @@
                             <div class="header__dropdown-col">
                                 <p class="header__dropdown-title">Кредит и ипотека</p>
                                 <ul class="header__dropdown-list">
-                                    <li><a href="./pages/crediting.html">Кредитование</a></li>
-                                    <li><a href="./pages/ipoteka.html">Ипотека</a></li>
+                                    <li><a href="./crediting.html">Кредитование</a></li>
+                                    <li><a href="./ipoteka.html">Ипотека</a></li>
                                 </ul>
                             </div>
                             <div class="header__dropdown-col">
@@ -202,7 +202,7 @@
                             внешняя и внутренняя отделка, пристройка любой сложности, замена кровельного покрытия и
                             многое другое</p>
                     </div>
-                    <button class="my-btn medium color-blue repair__button">Получить консультацию</button>
+                    <button class="my-btn medium color-blue repair__button" data-modal-open="consult-modal">Получить консультацию</button>
                 </div>
                 <div class="repair__tabs" aria-label="Услуги ремонта">
                     <button class="repair__tab is-active" id="repair-tab-01" aria-controls="repair-panel-01"
@@ -320,66 +320,66 @@
             <div class="my-container">
                 <h2 class="big-h2 my-faq__title">Ответы на частые <br> вопросы клиентов</h2>
                 <div class="my-faq__accordion my-accordion" data-accordion>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
+                    <div class="my-accordion__item" data-open="true">
                         <button class="my-accordion__head" aria-expanded="false">
                             Сколько стоит строительство под под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько времени занимает стройка?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Работаете ли вы зимой?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Выезжает ли специалист на участок бесплатно?<span class="my-accordion__icon"></span>
                         </button>
                         <div class="my-accordion__body">
                             <div class="my-accordion__inner">
@@ -479,6 +479,55 @@
             </div>
         </div>
     </footer>
+
+    <div class="modal" id="consult-modal" aria-hidden="true">
+        <div class="modal__overlay" data-modal-close></div>
+        <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно"></button>
+        <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="consult-modal-title">
+            <div class="modal__content">
+                <h2 class="modal__title" id="consult-modal-title">Запишитесь на консультацию</h2>
+                <p class="modal__text">Наш менеджер свяжется с вами для подтверждения заявки</p>
+                <form class="modal-form" novalidate>
+                    <div class="modal-form__fields">
+                        <div class="my-field">
+                            <label class="my-input__label" for="modal-name">Имя</label>
+                            <div class="my-input my-input--outline">
+                                <input class="my-input__field" type="text" id="modal-name" name="name"
+                                    placeholder="Иван" autocomplete="given-name">
+                            </div>
+                            <span class="my-input__error">Введите имя</span>
+                        </div>
+
+                        <div class="my-field">
+                            <label class="my-input__label" for="modal-phone">Телефон</label>
+                            <div class="my-input my-input--outline my-input--phone">
+                                <input class="my-input__field" type="tel" data-imask="off" id="modal-phone" name="phone"
+                                    placeholder="+7 999 999 99 99" autocomplete="tel">
+                            </div>
+                            <span class="my-input__error">Введите номер полностью</span>
+                        </div>
+
+                        <div class="my-field">
+                            <label class="callback-form__agreement">
+                                <input type="checkbox" name="agree">
+                                <span class="callback-form__checkbox"></span>
+                                <span class="callback-form__agreement-text">Я соглашаюсь с<a href="#">Политикой в
+                                        отношении обработки персональных данных</a>, а также на обработку персональных
+                                    данных</span>
+                            </label>
+                            <span class="my-input__error modal-form__agree-error">Необходимо согласие на обработку
+                                данных</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="my-btn medium color-blue modal-form__submit">Отправить</button>
+                </form>
+            </div>
+            <div class="modal__success">
+                <h2 class="modal__title">Спасибо!</h2>
+                <p class="modal__text">Заявка принята. Менеджер свяжется с вами в ближайшее время.</p>
+            </div>
+        </div>
+    </div>
 
 
     <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
