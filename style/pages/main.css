@@ -347,11 +347,6 @@
 
 .choose-house__swiper {
     overflow: visible;
-    cursor: grab;
-}
-
-.choose-house__swiper:active {
-    cursor: grabbing;
 }
 
 .choose-house__swiper-slide {
@@ -396,6 +391,14 @@
     height: 100%;
     object-fit: cover;
     transition: transform .4s ease;
+}
+
+.choose-house__card-badge {
+    display: none;
+}
+
+.choose-house__card-badge.badge-on {
+    display: flex;
 }
 
 .choose-house__card-image::after {

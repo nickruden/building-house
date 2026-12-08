@@ -55,3 +55,5 @@
         });
     }
 })();
+
+Fancybox.bind("[data-fancybox]", {});

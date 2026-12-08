@@ -10,6 +10,8 @@
 
     <!-- БИБИЛИОТЕКИ -->
     <link rel="stylesheet" href="./assets/libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/libs/fancybox/fancybox.css">
+    
 
     <!-- ОБЩИЕ СТИЛИ -->
     <link rel="stylesheet" href="./style/variables.css">
@@ -17,14 +19,20 @@
     <link rel="stylesheet" href="./style/custom.css">
 
     <link rel="stylesheet" href="./style/components/header.css">
-    <link rel="stylesheet" href="./style/components/footer.css">
-    <link rel="stylesheet" href="./style/components/modal.css">
+    <link rel="stylesheet" href="./style/components/cottage-card.css">
     <link rel="stylesheet" href="./style/components/breadcrumbs.css">
     <link rel="stylesheet" href="./style/components/my-accordion.css">
     <link rel="stylesheet" href="./style/components/faq-section.css">
+    <link rel="stylesheet" href="./style/components/gray-banner.css">
+    <link rel="stylesheet" href="./style/components/our-services.css">
+    <link rel="stylesheet" href="./style/components/footer.css">
+    <link rel="stylesheet" href="./style/components/modal.css">
 
     <link rel="stylesheet" href="./style/UI/button.css">
     <link rel="stylesheet" href="./style/UI/input.css">
+    <link rel="stylesheet" href="./style/UI/radio.css">
+    <link rel="stylesheet" href="./style/UI/search.css">
+    <link rel="stylesheet" href="./style/UI/select.css">
 
 
     <!-- СТИЛИ ДЛЯ ГЛАВНОЙ СТРАНИЦЫ -->
@@ -197,7 +205,7 @@
                     <div class="hero-section__pre-title">Гарантия качества, прозрачная смета и&nbspстрогий контроль на
                         всех этапах.</div>
                     <div class="flex hero-section__buttons">
-                        <a href="" class="my-btn">Смотреть проекты</a>
+                        <a href="./pages/building-house.html" class="my-btn">Смотреть проекты</a>
                         <button class="my-btn no-bg" data-modal-open="consult-modal">Бесплатная консультация</button>
                     </div>
                 </div>
@@ -208,7 +216,7 @@
                 <div class="flex wrap about-videos__cards">
                     <div class="about-videos__card">
                         <div class="about-videos__card-bg">
-                            <img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                            <img src="./assets/images/main/about-videos/card-bg-1.jpg" alt="#">
                         </div>
                         <div class="flex flex-column about-videos__card-inner">
                             <div class="flex flex-column about-videos__card-content">
@@ -216,12 +224,12 @@
                                     проектов</div>
                                 <div class="about-videos__card-pre-title">23 дома с интерьерами</div>
                             </div>
-                            <button class="my-btn small about-videos__card-btn">3 минуты</button>
+                            <a href="./assets/videos/video-1.mp4" data-fancybox="about-videos" class="my-btn small about-videos__card-btn">3 минуты</a>
                         </div>
                     </div>
                     <div class="about-videos__card">
                         <div class="about-videos__card-bg">
-                            <img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                            <img src="./assets/images/main/about-videos/card-bg-2.png" alt="#">
                         </div>
                         <div class="flex flex-column about-videos__card-inner">
                             <div class="flex flex-column about-videos__card-content">
@@ -229,7 +237,7 @@
                                     комплекс</div>
                                 <div class="about-videos__card-pre-title">Весь цикл — от склада до сдачи объекта</div>
                             </div>
-                            <button class="my-btn small about-videos__card-btn">5 минут</button>
+                            <a href="./assets/videos/video-1.mp4" data-fancybox="about-videos" class="my-btn small about-videos__card-btn">5 минуты</a>
                         </div>
                     </div>
                 </div>
@@ -267,7 +275,7 @@
                                         материалов</p>
                                 </div>
                             </div>
-                            <a href="#" class="offers__card-link my-btn circle-btn with-arrow"></a>
+                            <a href="./pages/crediting.html" class="offers__card-link my-btn circle-btn with-arrow"></a>
                         </div>
                     </div>
                     <div class="flex offers__card">
@@ -299,7 +307,7 @@
                                         Ростовской области</p>
                                 </div>
                             </div>
-                            <a href="#" class="offers__card-link my-btn circle-btn with-arrow"></a>
+                            <a href="./pages/ipoteka.html" class="offers__card-link my-btn circle-btn with-arrow"></a>
                         </div>
                     </div>
                     <div class="flex offers__card blue">
@@ -330,7 +338,7 @@
                                         объем работ. Прозрачная смета без скрытых платежей.</p>
                                 </div>
                             </div>
-                            <a href="#" class="offers__card-link my-btn circle-btn with-arrow"></a>
+                            <a href="./pages/materialy-tehnologii.html" class="offers__card-link my-btn circle-btn with-arrow"></a>
                         </div>
                     </div>
                 </div>
@@ -344,13 +352,13 @@
                         <div class="swiper-slide choose-house__swiper-slide">
                             <div class="choose-house__card house-card">
                                 <div class="choose-house__card-image">
-                                    <img src="./assets/images/main/hero-section/bg-img.jpg" alt="Коттедж Плюс"
+                                    <img src="./assets/images/cottage/cottage-img.jpg" alt="Коттедж Плюс"
                                         loading="lazy">
-                                    <span class="choose-house__card-badge">Новинка</span>
+                                    <span class="choose-house__card-badge badge-on">Новинка</span>
                                     <div class="choose-house__card-chips">
                                         <span class="house-card__chip">4 размера</span>
                                         <span class="house-card__chip">Брус</span>
-                                        <span class="house-card__chip">от 6 913 000 ₽</span>
+                                        <span class="house-card__chip">от <span>6 913 000</span> ₽</span>
                                     </div>
                                 </div>
                                 <div class="choose-house__card-info">
@@ -366,13 +374,13 @@
                                         loading="lazy">
                                     <span class="choose-house__card-badge">Новинка</span>
                                     <div class="choose-house__card-chips">
-                                        <span class="house-card__chip">4 размера</span>
-                                        <span class="house-card__chip">Брус</span>
-                                        <span class="house-card__chip">от 6 913 000 ₽</span>
+                                        <span class="house-card__chip">2 размера</span>
+                                        <span class="house-card__chip">Кирпич</span>
+                                        <span class="house-card__chip">от<span>7 800 000</span> ₽</span>
                                     </div>
                                 </div>
                                 <div class="choose-house__card-info">
-                                    <h3 class="choose-house__card-title">Коттедж Плюс</h3>
+                                    <h3 class="choose-house__card-title">Терра Коттедж</h3>
                                     <a href="./pages/cottage.html" class="choose-house__card-link">Подробнее</a>
                                 </div>
                             </div>
@@ -380,17 +388,17 @@
                         <div class="swiper-slide choose-house__swiper-slide">
                             <div class="choose-house__card house-card">
                                 <div class="choose-house__card-image">
-                                    <img src="./assets/images/main/hero-section/bg-img.jpg" alt="Коттедж Плюс"
+                                    <img src="./assets/images/cottage/cottage-img.jpg" alt="Коттедж Плюс"
                                         loading="lazy">
                                     <span class="choose-house__card-badge">Новинка</span>
                                     <div class="choose-house__card-chips">
-                                        <span class="house-card__chip">4 размера</span>
+                                        <span class="house-card__chip">6 размеров</span>
                                         <span class="house-card__chip">Брус</span>
-                                        <span class="house-card__chip">от 6 913 000 ₽</span>
+                                        <span class="house-card__chip">от <span>4 485 000</span> ₽</span>
                                     </div>
                                 </div>
                                 <div class="choose-house__card-info">
-                                    <h3 class="choose-house__card-title">Коттедж Плюс</h3>
+                                    <h3 class="choose-house__card-title">Брус Хаус</h3>
                                     <a href="./pages/cottage.html" class="choose-house__card-link">Подробнее</a>
                                 </div>
                             </div>
@@ -410,56 +418,50 @@
                                     <p class="projects__item-text">Наши проекты адаптированы под климат Краснодарского
                                         края и Ростовской области: учитываем глубину промерзания грунта, розу ветров и
                                         перепады температур.</p>
-                                    <a href="" class="revers-color projects__item-link">Смотреть проекты</a>
+                                    <a href="./pages/building-house.html" class="revers-color projects__item-link">Смотреть проекты</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="projects__item-bg"><img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                        <div class="projects__item-bg"><img src="./assets/images/main/projects/bg-img-1.jpg" alt="#">
                         </div>
                     </div>
                     <div class="flex flex-column projects__item">
                         <div class="projects__item-inner">
                             <div class="projects__item-desc">
                                 <div class="flex flex-column projects__item-desc-inner">
-                                    <h3 class="projects__item-title">коттеджи</h3>
-                                    <p class="projects__item-text">Наши проекты адаптированы под климат Краснодарского
-                                        края и Ростовской области: учитываем глубину промерзания грунта, розу ветров и
-                                        перепады температур.</p>
-                                    <a href="" class="revers-color projects__item-link">Смотреть проекты</a>
+                                    <h3 class="projects__item-title">БАНИ</h3>
+                                    <p class="projects__item-text">Мы строим бани из экологически чистого дерева (брус, оцилиндрованное бревно) и комбинированные варианты с облицовкой камнем.</p>
+                                    <a href="./pages/building-house.html" class="revers-color projects__item-link">Смотреть проекты</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="projects__item-bg"><img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                        <div class="projects__item-bg"><img src="./assets/images/main/projects/bg-img-2.jpg" alt="#">
                         </div>
                     </div>
                     <div class="flex flex-column projects__item">
                         <div class="projects__item-inner">
                             <div class="projects__item-desc">
                                 <div class="flex flex-column projects__item-desc-inner">
-                                    <h3 class="projects__item-title">коттеджи</h3>
-                                    <p class="projects__item-text">Наши проекты адаптированы под климат Краснодарского
-                                        края и Ростовской области: учитываем глубину промерзания грунта, розу ветров и
-                                        перепады температур.</p>
-                                    <a href="" class="revers-color projects__item-link">Смотреть проекты</a>
+                                    <h3 class="projects__item-title">НАВЕСЫ</h3>
+                                    <p class="projects__item-text">Функциональное решение для автомобилей (на 1, 2 и более машин), для зон отдыха с мангалом, для хранения дров, садового инвентаря и техники.</p>
+                                    <a href="./pages/building-house.html" class="revers-color projects__item-link">Смотреть проекты</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="projects__item-bg"><img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                        <div class="projects__item-bg"><img src="./assets/images/main/projects/bg-img-3.jpg" alt="#">
                         </div>
                     </div>
                     <div class="flex flex-column projects__item">
                         <div class="projects__item-inner">
                             <div class="projects__item-desc">
                                 <div class="flex flex-column projects__item-desc-inner">
-                                    <h3 class="projects__item-title">коттеджи</h3>
-                                    <p class="projects__item-text">Наши проекты адаптированы под климат Краснодарского
-                                        края и Ростовской области: учитываем глубину промерзания грунта, розу ветров и
-                                        перепады температур.</p>
-                                    <a href="" class="revers-color projects__item-link">Смотреть проекты</a>
+                                    <h3 class="projects__item-title">ЗАБОРЫ</h3>
+                                    <p class="projects__item-text">Устанавливаем заборы из профнастила, дерева, евроштакетника, ковки и камня с учетом всех нормативов Краснодарского края и Ростовской области, подбирая оптимальный материал под ваш бюджет, стиль и участок.</p>
+                                    <a href="./pages/building-house.html" class="revers-color projects__item-link">Смотреть проекты</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="projects__item-bg"><img src="./assets/images/main/hero-section/bg-img.jpg" alt="#">
+                        <div class="projects__item-bg"><img src="./assets/images/main/projects/bg-img-4.jpg" alt="#">
                         </div>
                     </div>
                 </div>
@@ -494,48 +496,27 @@
                     </div>
                     <div class="flex flex-column advantages__item">
                         <div class="advantages__item-icon">
-                            <svg viewBox="0 0 53 51" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M10.3057 10.0994C15.3271 8.53635 19.5729 4.24805 26.1211 4.24805C32.6696 4.24805 36.9202 8.53668 41.9436 10.0996C43.9851 10.7348 45.0059 11.0524 45.4192 11.5004C45.8324 11.9483 45.9534 12.603 46.1955 13.9124C48.7855 27.9219 43.1316 40.8739 29.6358 45.9152C28.1858 46.4569 27.4608 46.7277 26.1283 46.7277C24.7958 46.7277 24.0707 46.4569 22.6206 45.9153C9.12398 40.874 3.46473 27.922 6.0539 13.9125C6.29586 12.6033 6.41684 11.9487 6.82999 11.5007C7.24313 11.0527 8.264 10.735 10.3057 10.0994Z"
-                                    stroke-width="3.375" stroke-linecap="round" stroke-linejoin="round"
-                                    stroke="#0069BF" />
-                                <path
-                                    d="M21.7709 26.5497C21.7709 26.5497 22.8594 26.5497 23.948 28.6737C23.948 28.6737 27.4057 23.3637 30.4792 22.3018"
-                                    stroke-width="3.375" stroke-linecap="round" stroke-linejoin="round"
-                                    stroke="#0069BF" />
-                                <path
-                                    d="M37.0105 25.4876C37.0105 31.3528 32.1369 36.1075 26.125 36.1075C20.1132 36.1075 15.2396 31.3528 15.2396 25.4876C15.2396 19.6224 20.1132 14.8677 26.125 14.8677C32.1369 14.8677 37.0105 19.6224 37.0105 25.4876Z"
-                                    stroke-width="3.375" stroke-linecap="round" stroke="#0069BF" />
+                            <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="26.0002" cy="26.0002" r="21.6667" stroke-width="3.45" stroke="#0069BF"/>
+                                <path d="M26 17.3335V26.0002L30.3333 30.3335" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" stroke="#0069BF"/>
                             </svg>
-
                         </div>
                         <div class="advantages__item-body">
-                            <div class="advantages__item-title">100% гарантия по договору</div>
-                            <p class="advantages__item-text">Ваш дом под защитой. Вы ничего не теряете, даже если что-то
-                                пойдет не по плану.</p>
+                            <div class="advantages__item-title">Соблюдение сроков</div>
+                            <p class="advantages__item-text">Сроки строительства закреплены в договоре, и мы несём за них ответственность.</p>
                         </div>
                     </div>
                     <div class="flex flex-column advantages__item">
                         <div class="advantages__item-icon">
-                            <svg viewBox="0 0 53 51" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M10.3057 10.0994C15.3271 8.53635 19.5729 4.24805 26.1211 4.24805C32.6696 4.24805 36.9202 8.53668 41.9436 10.0996C43.9851 10.7348 45.0059 11.0524 45.4192 11.5004C45.8324 11.9483 45.9534 12.603 46.1955 13.9124C48.7855 27.9219 43.1316 40.8739 29.6358 45.9152C28.1858 46.4569 27.4608 46.7277 26.1283 46.7277C24.7958 46.7277 24.0707 46.4569 22.6206 45.9153C9.12398 40.874 3.46473 27.922 6.0539 13.9125C6.29586 12.6033 6.41684 11.9487 6.82999 11.5007C7.24313 11.0527 8.264 10.735 10.3057 10.0994Z"
-                                    stroke-width="3.375" stroke-linecap="round" stroke-linejoin="round"
-                                    stroke="#0069BF" />
-                                <path
-                                    d="M21.7709 26.5497C21.7709 26.5497 22.8594 26.5497 23.948 28.6737C23.948 28.6737 27.4057 23.3637 30.4792 22.3018"
-                                    stroke-width="3.375" stroke-linecap="round" stroke-linejoin="round"
-                                    stroke="#0069BF" />
-                                <path
-                                    d="M37.0105 25.4876C37.0105 31.3528 32.1369 36.1075 26.125 36.1075C20.1132 36.1075 15.2396 31.3528 15.2396 25.4876C15.2396 19.6224 20.1132 14.8677 26.125 14.8677C32.1369 14.8677 37.0105 19.6224 37.0105 25.4876Z"
-                                    stroke-width="3.375" stroke-linecap="round" stroke="#0069BF" />
+                            <svg width="51" height="51" viewBox="0 0 51 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.9998 36.125H33.9998" stroke-width="3.4125" stroke-linecap="round" stroke-linejoin="round" stroke="#0069BF"/>
+                                <path d="M16.9998 27.6245H25.4998" stroke-width="3.4125" stroke-linecap="round" stroke-linejoin="round" stroke="#0069BF"/>
+                                <path d="M27.625 5.3125V6.375C27.625 12.3854 27.625 15.3906 29.4922 17.2578C31.3594 19.125 34.3646 19.125 40.375 19.125H41.4375M42.5 22.6458V29.75C42.5 37.7639 42.5 41.7708 40.0104 44.2604C37.5208 46.75 33.5139 46.75 25.5 46.75C17.4861 46.75 13.4792 46.75 10.9896 44.2604C8.5 41.7708 8.5 37.7639 8.5 29.75V20.0937C8.5 13.198 8.5 9.75015 10.3829 7.41483C10.7633 6.94304 11.193 6.51329 11.6648 6.13291C14.0002 4.25 17.448 4.25 24.3437 4.25C25.8429 4.25 26.5925 4.25 27.279 4.49227C27.4218 4.54266 27.5618 4.60063 27.6983 4.66596C28.355 4.98005 28.8851 5.51012 29.9452 6.57025L40.0104 16.6354C41.2388 17.8638 41.853 18.478 42.1765 19.259C42.5 20.04 42.5 20.9086 42.5 22.6458Z" stroke-width="3.4125" stroke-linecap="round" stroke-linejoin="round" stroke="#0069BF"/>
                             </svg>
-
                         </div>
                         <div class="advantages__item-body">
-                            <div class="advantages__item-title">100% гарантия по договору</div>
-                            <p class="advantages__item-text">Ваш дом под защитой. Вы ничего не теряете, даже если что-то
-                                пойдет не по плану.</p>
+                            <div class="advantages__item-title">Фиксированная смета</div>
+                            <p class="advantages__item-text">Бюджет утверждён один раз — и он окончательный.</p>
                         </div>
                     </div>
                 </div>
@@ -614,66 +595,66 @@
             <div class="my-container">
                 <h2 class="big-h2 my-faq__title">Ответы на частые <br> вопросы клиентов</h2>
                 <div class="my-faq__accordion my-accordion" data-accordion>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
-                        <button class="my-accordion__head" aria-expanded="false">
-                            Сколько стоит строительство под ключ?<span class="my-accordion__icon"></span>
-                        </button>
-                        <div class="my-accordion__body">
-                            <div class="my-accordion__inner">
-                                <div class="my-accordion__text text-info">
-                                    <ul>
-                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
-                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
-                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
-                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
-                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
-                                    </ul>
-                                </div><br>
-                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="my-accordion__item" data-open="false">
+                    <div class="my-accordion__item" data-open="true">
                         <button class="my-accordion__head" aria-expanded="false">
                             Сколько стоит строительство под под ключ?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Сколько времени занимает стройка?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Работаете ли вы зимой?<span class="my-accordion__icon"></span>
+                        </button>
+                        <div class="my-accordion__body">
+                            <div class="my-accordion__inner">
+                                <div class="my-accordion__text text-info">
+                                    <ul>
+                                        <li>Каркасный дом &mdash; от 25 000 ₽/м&sup2;</li>
+                                        <li>Дом из бруса &mdash; от 35 000 ₽/м&sup2;</li>
+                                        <li>Кирпичный дом &mdash; от 55 000 ₽/м&sup2;</li>
+                                        <li>Баня &mdash; от 350 000 ₽ (под ключ)</li>
+                                        <li>Забор из профнастила &mdash; от 1 200 ₽/пог. м</li>
+                                    </ul>
+                                </div><br>
+                                <p>Ответ можно добавить здесь: в макете раскрытые ответы не нарисованы.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="my-accordion__item" data-open="false">
+                        <button class="my-accordion__head" aria-expanded="false">
+                            Выезжает ли специалист на участок бесплатно?<span class="my-accordion__icon"></span>
                         </button>
                         <div class="my-accordion__body">
                             <div class="my-accordion__inner">
@@ -856,11 +837,15 @@
 
 
     <script src="./assets/libs/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/libs/fancybox/fancybox.umd.js"></script>
     <script src="./assets/libs/imask/imask.js"></script>
 
     <script src="./assets/script/my-accordion.js"></script>
     <script src="./assets/script/header.js"></script>
     <script src="./assets/script/modal.js"></script>
+    <script src="./assets/script/my-select.js"></script>
+    <script src="./assets/script/my-tabs.js"></script>
+    <script src="./assets/script/search.js"></script>
 
 
     <!-- СКРИПТЫ СТРАНИЦЫ -->
@@ -868,7 +853,6 @@
         new Swiper('.choose-house__swiper', {
             slidesPerView: 'auto',
             spaceBetween: 40,
-            grabCursor: true,
             watchOverflow: true,
             breakpoints: {
                 0: { spaceBetween: 16 },
@@ -881,7 +865,6 @@
             slidesPerView: 'auto',
             spaceBetween: 30,
             speed: 600,
-            grabCursor: true,
             watchOverflow: true,
             breakpoints: {
                 0: {
