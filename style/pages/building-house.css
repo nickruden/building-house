@@ -194,14 +194,14 @@
     align-items: center;
     justify-content: center;
     gap: 12px;
-    min-height: 38px;
-    padding: 0 15px;
+    padding: 12px 20px;
     border-radius: 50px;
     background: var(--color-white);
-    color: var(--color-text);
+    color: #242424;
     font-family: inherit;
-    font-size: var(--fz-xs);
-    font-weight: 400;
+    font-size: var(--fz-m);
+    line-height: 1.2;
+    font-weight: 500;
     transition: background 0.2s, color 0.2s;
 }
 
