@@ -81,6 +81,24 @@
     }
 }
 
+.credit-items__service-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.credit-items__service-content h3 {
+    font-size: var(--fz-m-plus);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.credit-items__service-content p {
+    font-size: var(--fz-xs);
+    font-weight: 300;
+    line-height: 1.5;
+}
+
 .credit-items__service-content {}
 
 
@@ -196,8 +214,8 @@
 
 @media (max-width: 769px) {
     .credit-manager {
-    padding: 70px 0px 100px;
-}
+        padding: 70px 0px 100px;
+    }
 }
 
 .credit-manager__container {
@@ -205,17 +223,16 @@
 }
 
 .credit-manager__head {
-    gap: 14px;
+    gap: 13px;
 }
 
-.credit-manager__title {
-}
+.credit-manager__title {}
 
 .credit-manager__accent {
     color: var(--color-blue);
 }
 
-.credit-manager__text {
+.credit-manager__pre-title {
     font-size: var(--fz-xs);
     line-height: 1.5;
     font-weight: 300;
@@ -285,6 +302,6 @@
 
 @media (max-width: 575px) {
     .credit-manager-card__text {
-    font-size: var(--fz-xs);
-}
+        font-size: var(--fz-xs);
+    }
 }
