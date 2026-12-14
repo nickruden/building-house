@@ -248,11 +248,19 @@
     display: flex;
     flex-direction: column;
     gap: 18px;
-    font-size: var(--fz-xs);
+    font-size: var(--fz-m-plus);
     line-height: 1.5;
     font-weight: 400;
     color: var(--color-black);
 }
+
+
+@media (max-width: 992px) {
+    .cottage-about__text {
+        font-size: var(--fz-m);
+    }
+}
+
 
 
 /* ПЛАНИРОВКИ */
@@ -284,9 +292,16 @@
 }
 
 .cottage-plans__note {
-    font-size: var(--fz-xs);
+    font-size: var(--fz-m-plus);
     line-height: 1.5;
     font-weight: 400;
+}
+
+
+@media (max-width: 575px) {
+    .cottage-plans__note {
+        font-size: var(--fz-m);
+    }
 }
 
 .cottage-plans__images {
@@ -403,14 +418,20 @@ details.cottage-kit__box {
 }
 
 .cottage-kit__name {
-    font-size: var(--fz-m-plus);
+    font-size: 20px;
     line-height: 1.2;
     font-weight: 500;
 }
 
+@media (max-width: 769px) {
+    .cottage-kit__name {
+        font-size: 18px;
+    }
+}
+
 .cottage-kit__price {
     margin-top: -4px;
-    font-size: var(--fz-m);
+    font-size: var(--fz-m-plus);
     line-height: 1.2;
     font-weight: 500;
     color: var(--color-blue);
@@ -418,7 +439,7 @@ details.cottage-kit__box {
 
 .cottage-kit__lead,
 .cottage-kit__term {
-    font-size: var(--fz-xs);
+    font-size: var(--fz-m);
     line-height: 1.2;
     color: var(--color-black);
 }
@@ -434,7 +455,7 @@ details.cottage-kit__box {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: var(--fz-xs);
+    font-size: 18px;
     line-height: 1.2;
     font-weight: 500;
     cursor: pointer;
@@ -479,7 +500,7 @@ details.cottage-kit__box {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 10px;
+    margin-top: 20px;
     max-width: 95%;
 }
 
@@ -492,7 +513,7 @@ details.cottage-kit__box {
 .cottage-kit__spec {
     display: flex;
     flex-direction: column;
-    font-size: var(--fz-s);
+    font-size: var(--fz-m);
     line-height: 1.5;
     font-weight: 400;
 }
@@ -518,13 +539,28 @@ details.cottage-kit__box {
 }
 
 .cottage-kit__buy-title {
-    font-size: var(--fz-xs);
+    font-size: 18px;
     line-height: 1.2;
     font-weight: 500;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 575px) {
+    .cottage-kit__buy-title {
+        font-size: 16px;
+    }
 }
 
 .cottage-kit__checkbox {
     margin-top: 0;
+}
+
+.cottage-kit__checkbox .my-radio-btn__text {
+    font-size: 14px;
+}
+
+.cottage-kit__checkbox .my-radio-btn__value {
+    font-size: 14px;
 }
 
 .cottage-kit__footer {
